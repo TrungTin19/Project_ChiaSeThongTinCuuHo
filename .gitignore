@@ -1,0 +1,13 @@
+# Bỏ qua thư viện nặng
+node_modules/
+
+# Bỏ qua file cấu hình môi trường (bảo mật)
+.env
+
+# Bỏ qua file build
+build/
+dist/
+
+# Bỏ qua file hệ thống
+.DS_Store
+Thumbs.db
